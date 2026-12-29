@@ -1,14 +1,14 @@
 {
-  "version": "3.4.1",
+  "version": "3.4.2",
   "hot_updatable": true,
-  "hot_patch_url": "https://raw.githubusercontent.com/wangjun070301-art/xiaoyu-home-updates/main/xiaoyu-hotpatch-3.4.1.zip",
-  "hot_patch_sha256": "353998b977ee5b27e9d81ea3a59129f12f9f44998905aa8e8ea95418186ab80d",
+  "hot_patch_url": "https://raw.githubusercontent.com/wangjun070301-art/xiaoyu-home-updates/main/xiaoyu-hotpatch-3.4.2.zip",
+  "hot_patch_sha256": "f59faee677974e6600bc60db207fa263448dd13a7510d8c2b991552075480f2c",
   "package_urls": {
-    "modelscope": "https://modelscope.cn/models/wangjun070301/xiaoyu-home-updates/resolve/master/xiaoyu-hotpatch-3.4.1.zip",
-    "gitee": "https://gitee.com/jiayi-07/xiaoyu-home-updates/raw/master/xiaoyu-hotpatch-3.4.1.zip",
-    "github": "https://raw.githubusercontent.com/wangjun070301-art/xiaoyu-home-updates/main/xiaoyu-hotpatch-3.4.1.zip"
+    "modelscope": "https://modelscope.cn/models/wangjun070301/xiaoyu-home-updates/resolve/master/xiaoyu-hotpatch-3.4.2.zip",
+    "gitee": "https://gitee.com/jiayi-07/xiaoyu-home-updates/raw/master/xiaoyu-hotpatch-3.4.2.zip",
+    "github": "https://raw.githubusercontent.com/wangjun070301-art/xiaoyu-home-updates/main/xiaoyu-hotpatch-3.4.2.zip"
   },
   "release_notes": "三平台热更新支持、QQ 扫码登录、聊天自动语音与自动学歌",
-  "updated_at": "2026-12-29T22:46:53.183790",
+  "updated_at": "2026-12-29T22:52:30.271022",
   "size_bytes": 33939
 }
